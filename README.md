@@ -39,16 +39,17 @@ I'm a **Computer Science and Engineering undergraduate at IIIT Delhi**, passiona
 
 ### 📌 Featured Projects
 
-#### 🌾 CampusConnect
-A modern campus networking and dating platform built with Spring Boot, React, MySQL and JWT Authentication.
+#### 🍔 Campus Kitchen – Campus Food Ordering Platform
+A modern campus food ordering platform designed to make campus dining smarter, faster, and more convenient.
 
-#### 🏫 Hospital Management System
-A modern web application for managing hospital operations, built with vanilla JavaScript and Supabase.
+#### 💻 STEPUE
+Ankle-Worn Gait Monitoring & FOG-Like Condition Detection
 
 #### 🤖 CodeForge AI
 CodeForge AI is a full-stack coding interview preparation and competitive programming platform inspired by modern online judges such as LeetCode.
 
----
+#### 🚗 Arduino Obstacle Avoiding Robot Car
+An autonomous obstacle avoiding robot car built using Arduino Uno, HC-SR04 Ultrasonic Sensor, L298N Motor Driver, and Embedded C.
 ## 🚀 LeetCode Stats
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/rohitchell81?theme=dark&font=Baloo&ext=contest)
